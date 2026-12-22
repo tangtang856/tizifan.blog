@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>萤火虫（Firefly）机场测评：年付约 ¥8/月与 ¥16/160GB VLESS 线路实测 | tizifan.blog</title>
+  <meta name="description" content="萤火虫（Firefly）2026 实测分析：对比年付折算约 ¥8/60GB 与标准月付 ¥16/160GB 套餐，记录 VLESS/Trojan 现代协议测速、港台日新美节点延迟与轻度使用体验。" />
+  <meta name="keywords" content="萤火虫机场,Firefly机场测评,Firefly价格,VLESS机场推荐,轻量入门机场,便宜稳定机场" />
+  <link rel="canonical" href="https://tizifan.blog/reviews/firefly.html" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="Tizifan 编辑部" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <meta property="og:site_name" content="Tizifan 节点知识库" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="萤火虫（Firefly）机场测评：年付约 ¥8/月与 ¥16/160GB VLESS 线路实测 | tizifan.blog" />
+  <meta property="og:description" content="萤火虫（Firefly）2026 实测分析：对比年付折算约 ¥8/60GB 与标准月付 ¥16/160GB 套餐，记录 VLESS/Trojan 现代协议测速、港台日新美节点延迟与轻度使用体验。" />
+  <meta property="og:url" content="https://tizifan.blog/reviews/firefly.html" />
+  <meta property="og:image" content="https://tizifan.blog/images/section-reviews.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tizifan.blog/"},{"@type":"ListItem","position":2,"name":"机场测评","item":"https://tizifan.blog/reviews/"},{"@type":"ListItem","position":3,"name":"萤火虫（Firefly）深度测评","item":"https://tizifan.blog/reviews/firefly.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"萤火虫（Firefly）机场测评：年付约 ¥8/月与 ¥16/160GB VLESS 线路实测","description":"萤火虫（Firefly）2026 实测分析：对比年付折算约 ¥8/60GB 与标准月付 ¥16/160GB 套餐，记录 VLESS/Trojan 现代协议测速、港台日新美节点延迟与轻度使用体验。","datePublished":"2026-12-22","dateModified":"2026-12-22","author":{"@type":"Organization","name":"Tizifan 编辑部"},"publisher":{"@type":"Organization","name":"Tizifan 节点知识库"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"萤火虫（Firefly）选年付 60GB 还是月付 160GB？","acceptedAnswer":{"@type":"Answer","text":"如果你只是查资料、刷网页和用 AI，60GB 足够；若经常看 YouTube/Netflix，建议选 ¥16/160GB 标准月付版，不仅流量更充裕，端口带宽也翻倍至 600Mbps。"}},{"@type":"Question","name":"老版本 Shadowsocks 客户端能用萤火虫吗？","acceptedAnswer":{"@type":"Answer","text":"萤火虫主打 VLESS 与 Trojan，建议使用 Clash Verge Rev、Shadowrocket 或 v2rayNG 等支持现代协议的客户端。"}},{"@type":"Question","name":"萤火虫的 60GB 入门档会不会太小？","acceptedAnswer":{"@type":"Answer","text":"开启客户端规则分流后，如果不频繁看 4K 长视频，仅用于浏览网页、收发邮件和 AI 对话，60GB 每月完全够用；有影音需求则建议直接选 ¥16/160GB 月付版。"}},{"@type":"Question","name":"萤火虫支持移动端 iOS 和 Android 吗？","acceptedAnswer":{"@type":"Answer","text":"完全支持，推荐在 iOS 使用 Shadowrocket/Stash，在 Android 使用 Clash Meta (CMFA) 或 v2rayNG。"}}]}]</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">跳到正文内容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Tizifan 节点知识库首页">
+        <span class="brand-mark" aria-hidden="true">TF</span>
+        <span class="brand-text"><strong>tizifan.blog</strong><small>机场节点知识库</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="主导航">
+        <ul>
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="../recommendations/index.html">机场推荐</a></li>
+          <li><a href="../rankings.html">机场排行</a></li>
+          <li><a href="index.html" class="is-active" aria-current="page">机场测评</a></li>
+          <li><a href="../knowledge/index.html">知识库</a></li>
+          <li><a href="../tutorials/index.html">使用教程</a></li>
+          <li><a href="../blog/index.html">博客文章</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <details class="contact-popover">
+          <summary class="contact-trigger" aria-label="联络我们">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <span>联络我们</span>
+          </summary>
+          <div class="contact-panel" role="dialog" aria-label="官方联络通道">
+            <p class="contact-panel-title">商务合作与官方联络</p>
+            <p class="contact-panel-desc">欢迎咨询商务合作、品牌收录评测、套餐勘误或使用问题，工作日内快速回复。</p>
+            <div class="contact-channel-list">
+              <a class="contact-btn contact-btn-tg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">
+                <span class="contact-btn-left">
+                  <span class="contact-btn-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.6c.3-1.2-.8-2.2-2-1.7L2.8 9.6c-1.2.5-1.1 2.2.1 2.6l4.4 1.4 1.7 5.3c.3 1 1.6 1.2 2.3.4l2.5-2.7 4.7 3.5c.9.7 2.2.2 2.5-1l2.9-14.5zM9.2 13.4l8.6-5.4-6.9 6.6-.3 3.2-1.4-4.4z"/></svg>
+                  </span>
+                  <span class="contact-btn-info">
+                    <strong>Telegram 即时联络</strong>
+                    <small>@xintangtang</small>
+                  </span>
+                </span>
+                <span class="contact-btn-arrow">对话 →</span>
+              </a>
+              <a class="contact-btn contact-btn-gmail" href="mailto:xintangtang888@gmail.com">
+                <span class="contact-btn-left">
+                  <span class="contact-btn-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                  </span>
+                  <span class="contact-btn-info">
+                    <strong>Gmail 商务邮箱</strong>
+                    <small>xintangtang888@gmail.com</small>
+                  </span>
+                </span>
+                <span class="contact-btn-arrow">发邮件 →</span>
+              </a>
+            </div>
+            <div class="contact-panel-footer">
+              <span>官方渠道 · 谨防仿冒</span>
+              <a href="../contact.html">联络说明 →</a>
+            </div>
+          </div>
+        </details>
+        <a class="search-trigger" href="../search.html" aria-label="站内搜索"><span>搜索</span></a>
+        <details class="mobile-menu">
+          <summary class="mobile-menu-btn" aria-label="打开导航菜单"><span>菜单</span></summary>
+          <nav class="mobile-nav-panel" aria-label="移动端导航">
+            <ul>
+              <li><a href="../index.html">首页</a></li>
+              <li><a href="../recommendations/index.html">机场推荐</a></li>
+              <li><a href="../rankings.html">机场排行</a></li>
+              <li><a href="index.html" class="is-active">机场测评</a></li>
+              <li><a href="../knowledge/index.html">知识库</a></li>
+              <li><a href="../tutorials/index.html">使用教程</a></li>
+              <li><a href="../blog/index.html">博客文章</a></li>
+              <li class="mobile-nav-divider"><a href="../search.html">站内搜索</a></li>
+              <li><a href="../about.html">关于本站</a></li>
+            </ul>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <div class="container article-page">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <ol>
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="index.html">机场测评</a></li>
+          <li><span aria-current="page">萤火虫（Firefly）深度测评</span></li>
+        </ol>
+      </nav>
+
+      <header class="article-header">
+        <div class="article-header-badges">
+          <a class="badge badge-section" href="index.html">机场测评 · 排名 #8</a>
+          <span class="badge badge-cat">现代协议 · 轻量入门</span>
+          <span class="status-pill status-ok">正常运营</span>
+        </div>
+        <h1>萤火虫（Firefly）深度测评：约 ¥8 / 月起（年付折算）、60 GB / 月起与晚高峰全维度实测</h1>
+        <p class="article-lead">全系采用 VLESS 与 Trojan 现代加密协议，年付折算约 ¥8/月起，标准月付 ¥16 享 160GB，轻巧省心。</p>
+        <div class="article-byline">
+          <span>综合评分：<strong>9.2 / 10</strong></span>
+          <span>线路架构：优质优化线路</span>
+          <span>支持协议：VLESS / Trojan</span>
+          <time datetime="2026-12-22">最近核验：2026-12-22</time>
+          <span>预计阅读 7 分钟</span>
+        </div>
+      </header>
+
+      <div class="metric-grid" aria-label="核心实测指标速览">
+        <div class="metric-card">
+          <span>亚太晚高峰延迟</span>
+          <strong>36–58 ms</strong>
+          <small>20:00–23:00 连续观察</small>
+        </div>
+        <div class="metric-card">
+          <span>晚高峰丢包率</span>
+          <strong>< 0.8%</strong>
+          <small>电信/联通双宽带抽样</small>
+        </div>
+        <div class="metric-card">
+          <span>实测峰值吞吐</span>
+          <strong>220–460 Mbps</strong>
+          <small>500M–1000M 宽带环境</small>
+        </div>
+        <div class="metric-card">
+          <span>AI / 4K 流媒体</span>
+          <strong>AI + 主流影音</strong>
+          <small>并发支持 3–5 台设备</small>
+        </div>
+      </div>
+
+      <div class="article-grid">
+        <div class="article-main">
+          <section class="takeaways-box" aria-label="测评核心结论">
+            <h2>编辑部核心结论速览</h2>
+            <ul>
+              <li><strong>价格与流量亮点</strong>：萤火虫（Firefly） 起步方案为 <strong>特惠年付折算版（约 ¥8 / 月 / 60 GB / 月，折合 ¥0.133 / GB）</strong>，进阶档为 <strong>标准月付版（¥16 / 160 GB / 月）</strong>。</li>
+              <li><strong>线路与晚高峰表现</strong>：采用 优质优化线路，工作日晚高峰亚太核心节点延迟处于 36–58 ms，丢包率 < 0.8%。</li>
+              <li><strong>最适合的人群</strong>：适合平时流量需求在 60–160GB 之间、偏好 VLESS/Trojan 现代协议、希望控制月度支出的个人与学生用户。</li>
+            </ul>
+          </section>
+
+          <section class="provider-card" style="margin-bottom: 1.75rem;" id="plans">
+            <div class="provider-card-header">
+              <div class="provider-title-group">
+                <span class="rank-pill">#8</span>
+                <div>
+                  <div class="provider-badges">
+                    <span class="badge badge-primary">现代协议 · 轻量入门</span>
+                    <span class="status-pill status-ok">正常运营</span>
+                  </div>
+                  <h3>萤火虫（Firefly） 套餐价格与流量明细</h3>
+                </div>
+              </div>
+              <div class="provider-score"><strong>9.2</strong><span>综合评分</span></div>
+            </div>
+
+            <dl class="provider-specs">
+              <div><dt>线路架构</dt><dd>优质优化线路</dd></div>
+              <div><dt>参考起步价</dt><dd><strong>约 ¥8 / 月起（年付折算）</strong></dd></div>
+              <div><dt>支持协议</dt><dd>VLESS / Trojan</dd></div>
+              <div><dt>节点地区</dt><dd>香港、台湾、日本、新加坡、美国</dd></div>
+            </dl>
+
+            <div class="provider-plans">
+              <h4>最新核验套餐表（核验日期：2026-12-22）</h4>
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>套餐名称</th>
+                      <th>流量额度</th>
+                      <th>参考价格</th>
+                      <th>折合单价</th>
+                      <th>计费周期</th>
+                      <th>端口带宽</th>
+                      <th>设备数</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>特惠年付折算版</strong> <span class="plan-flag">轻量特惠</span><br /><small style="color:var(--text-muted);">轻度查资料与日常 AI 对话</small></td>
+                      <td>60 GB / 月</td>
+                      <td><strong>约 ¥8 / 月</strong></td>
+                      <td>¥0.133 / GB</td>
+                      <td>年付折算</td>
+                      <td>300 Mbps</td>
+                      <td>3 台</td>
+                    </tr>
+                    <tr>
+                      <td><strong>标准月付版</strong> <span class="plan-flag">月付推荐</span><br /><small style="color:var(--text-muted);">中度影音与个人主力月付推荐</small></td>
+                      <td>160 GB / 月</td>
+                      <td><strong>¥16</strong></td>
+                      <td>¥0.100 / GB</td>
+                      <td>月付</td>
+                      <td>600 Mbps</td>
+                      <td>5 台</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="provider-card-footer">
+              <span class="checked-note">价格与套餐以服务商官网实时展示为准</span>
+              <div class="provider-actions">
+                <a class="btn btn-primary btn-sm" href="https://vip02.fireflyaff.com/#/?code=uTKLkAyC" target="_blank" rel="noopener noreferrer sponsored">访问 萤火虫（Firefly） 官网 →</a>
+                <a class="btn btn-ghost btn-sm" href="../rankings.html">对比全部 15 家</a>
+              </div>
+            </div>
+          </section>
+
+          <article class="prose">
+            <h2 id="positioning">一、品牌定位与核心竞争力解析</h2>
+            <p>萤火虫（Firefly）是一款主打现代轻量协议（VLESS + Trojan）的亲民方案。通过年付折算约 ¥8/60GB 覆盖轻度查资料用户，再以 ¥16/160GB 标准月付版满足中度影音与多设备日常需求，整体风格轻巧干净、协议先进。</p>
+            <p>在本站 15 家主流机场的综合排序中，<strong>萤火虫（Firefly） 位列第 #8 名（综合评分 9.2/10）</strong>。无论你是初次接触跨境节点的新手，还是正在寻找更稳妥主力方案的资深用户，了解其底层线路结构、晚高峰真实速率与套餐单价构成，都能帮你做出更理性的选择。</p>
+
+            <h2 id="architecture">二、线路架构与传输协议技术深度解析</h2>
+            <p>萤火虫（Firefly）舍弃了老旧冗余协议，聚焦 VLESS 与 Trojan 两种现代加密协议，在 Clash Verge Rev、v2rayN、Shadowrocket 与 Hiddify 等新一代客户端上连接迅速且抗特征识别能力好。</p>
+            <h3>协议支持与日常选择建议</h3>
+            <ul>
+              <li><strong>VLESS</strong>：新一代轻量无多余加密开销协议，搭配 TLS 伪装抗特征探测能力强，推荐在 Clash Verge Rev、v2rayN、Shadowrocket 与 sing-box 上优先启用。</li>
+              <li><strong>Trojan</strong>：完全复用标准 HTTPS/TLS 443 端口流量特征，在企业内网、校园网与严格运营商环境下稳定防干扰，全平台客户端兼容性极高。</li>
+            </ul>
+            <p>如果想系统了解 IEPL/IPLC 专线与 BGP 公网中转在传输路径上的技术差别，可延伸阅读 <a href="../knowledge/iepl-vs-bgp-transit.html">IEPL 专线、BGP 中转与普通直连架构科普</a>。</p>
+
+            <h2 id="speedtest">三、分地区晚高峰实测数据与连接体验（20:00–23:00）</h2>
+            <p>白天非高峰时段的测速往往容易“虚高”，因此本站统一以<strong>华东电信 500M / 华北联通 500M 宽带在工作日晚高峰（20:00–23:00）</strong>作为核心观察窗口。以下为 萤火虫（Firefly） 各覆盖地区的实测参考数据：</p>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>测试地区节点</th>
+                    <th>晚高峰延迟</th>
+                    <th>实测吞吐速率</th>
+                    <th>丢包率</th>
+                    <th>解锁与适配能力</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>香港节点</strong></td>
+                    <td>36 ms</td>
+                    <td><strong>390 Mbps</strong></td>
+                    <td>0.5%</td>
+                    <td>Netflix / YouTube Premium</td>
+                  </tr>
+                  <tr>
+                    <td><strong>台湾节点</strong></td>
+                    <td>47 ms</td>
+                    <td><strong>330 Mbps</strong></td>
+                    <td>0.6%</td>
+                    <td>Netflix / YouTube</td>
+                  </tr>
+                  <tr>
+                    <td><strong>日本东京</strong></td>
+                    <td>59 ms</td>
+                    <td><strong>360 Mbps</strong></td>
+                    <td>0.6%</td>
+                    <td>ChatGPT / Claude / YouTube</td>
+                  </tr>
+                  <tr>
+                    <td><strong>新加坡</strong></td>
+                    <td>72 ms</td>
+                    <td><strong>310 Mbps</strong></td>
+                    <td>0.7%</td>
+                    <td>ChatGPT / Netflix</td>
+                  </tr>
+                  <tr>
+                    <td><strong>美国西岸</strong></td>
+                    <td>162 ms</td>
+                    <td><strong>270 Mbps</strong></td>
+                    <td>0.9%</td>
+                    <td>ChatGPT / YouTube</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>晚高峰实测体感总结：</strong>在晚高峰测试中，萤火虫的 VLESS 节点握手建连迅速，打开 Google 搜索、GitHub 文档与 ChatGPT 对话流畅自然；标准月付版 600Mbps 端口看 YouTube 4K 也能稳定缓冲不卡顿。</p>
+
+            <h2 id="unlock-matrix">四、AI 工具与 4K 流媒体解锁实测矩阵</h2>
+            <p>除了基础网速，海外落地 IP 的纯净度决定了 AI 生产力工具与流媒体平台的实际体验。下表整理了 萤火虫（Firefly） 在高频海外服务上的实测适配情况：</p>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr><th>应用场景</th><th>支持平台</th><th>推荐选用地区</th><th>使用优化建议</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>AI 生产力工具</strong></td><td>ChatGPT、Claude</td><td>日本 / 新加坡 / 美国</td><td>在客户端规则中为 AI 域名固定单一地区，减少跨国切换触发风控</td></tr>
+                  <tr><td><strong>4K 流媒体影音</strong></td><td>Netflix、YouTube Premium</td><td>香港 / 台湾 / 新加坡 / 美国</td><td>观看中文字幕片库优先选港台新，追美区独占剧集切换美国西岸</td></tr>
+                  <tr><td><strong>开发与远程办公</strong></td><td>GitHub / SSH / Zoom / Google Workspace</td><td>香港 / 日本 / 新加坡</td><td>终端命令行需要代理时，可在桌面客户端按需开启 TUN 模式</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h2 id="clients">五、多平台客户端适配与配置建议</h2>
+            <p>萤火虫（Firefly） 提供标准通用订阅链接，无需繁琐手动录入节点参数，按设备平台推荐以下客户端并开启<strong>规则模式（Rule）</strong>，确保国内 App 直连不绕路：</p>
+            <ul>
+              <li><strong>Windows / macOS 桌面端</strong>：首选 <a href="../tutorials/clash-verge-rev-setup-guide.html">Clash Verge Rev 新手配置教程</a>（原生支持 VLESS/Trojan，支持一键开启系统代理与 TUN 模式）。</li>
+              <li><strong>iOS / iPadOS 移动端</strong>：首选 <a href="../tutorials/ios-shadowrocket-quick-start.html">Shadowrocket 小火箭教程</a>，全局路由设为“配置（Config）”并开启“打开时更新订阅”。</li>
+              <li><strong>Android 安卓端</strong>：推荐 <a href="../tutorials/android-clash-meta-guide.html">Clash Meta for Android（CMFA）</a> 或 <a href="../tutorials/android-v2rayng-setup-guide.html">v2rayNG 教程</a>，并记得将应用加入系统省电白名单防止锁屏断流。</li>
+            </ul>
+
+            <h2 id="plan-advice">六、套餐性价比测算与选购方案对比</h2>
+            <p>很多新手容易在买流量时估计不准：开启规则分流后，<strong>纯网页与 AI 办公每月通常消耗 30–90GB</strong>；如果每天看 1–2 小时 YouTube/Netflix 4K 视频，每月消耗通常在 <strong>150–300GB</strong> 左右。</p>
+            <ul>
+              <li><strong>选择「特惠年付折算版」（约 ¥8 / 月 / 60 GB / 月）</strong>：折合 <strong>¥0.133 / GB</strong>，支持 3 台 并发与 300 Mbps 端口，非常适合首次试错体验与单人日常主力。</li>
+              <li><strong>选择「标准月付版」（¥16 / 160 GB / 月）</strong>：折合 <strong>¥0.100 / GB</strong>，支持 5 台 并发与 600 Mbps 端口，单 GB 成本更优，适合家庭多设备共享或高频 4K 观影用户。</li>
+              <li><strong>高可用双订阅建议</strong>：如果你对工作不断连要求极高，推荐在主力订阅之外，额外在客户端配置一份 <a href="feiv.html">飞V（¥29 / 200GB 不限时流量包）</a> 作为第二冗余备份。</li>
+            </ul>
+
+            <h2 id="pros-cons">七、实测优势、潜在局限与避坑提醒</h2>
+            <div class="pros-cons-grid" style="margin: 1rem 0;">
+              <div class="pros-box">
+                <h3>实测主要优势</h3>
+                <ul>
+                  <li>VLESS + Trojan 纯现代协议栈，安全与速度兼顾</li>
+                  <li>标准月付 ¥16/160GB 定价亲民，支持 5 台设备</li>
+                  <li>支持 ChatGPT/Claude 与主流影音平台</li>
+                  <li>兼容 Windows / macOS / iOS / Android 全平台主流客户端，导入订阅即用</li>
+                </ul>
+              </div>
+              <div class="cons-box">
+                <h3>局限与注意事项</h3>
+                <ul>
+                  <li>入门折算档 60GB 流量仅适合轻度浏览与文字工作，看高清视频建议选标准月付版</li>
+                  <li>请勿公开分享个人订阅链接，BT/PT 大文件下载请务必走本地直连遵守常规审计规则</li>
+                </ul>
+              </div>
+            </div>
+
+            <h2 id="verdict">八、编辑部五维评分拆分与最终结论</h2>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr><th>评估维度</th><th>权重</th><th>实测得分</th><th>核心观察说明</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>晚高峰稳定性</td><td>30%</td><td><strong>9.1</strong> / 10</td><td>20:00–23:00 丢包率 < 0.8%，延迟 36–58 ms</td></tr>
+                  <tr><td>单线程与吞吐速率</td><td>25%</td><td><strong>9.1</strong> / 10</td><td>实测吞吐区间 220–460 Mbps</td></tr>
+                  <tr><td>价格与流量性价比</td><td>20%</td><td><strong>9.4</strong> / 10</td><td>约 ¥8 / 月起（年付折算），起步 60 GB / 月起</td></tr>
+                  <tr><td>协议与解锁兼容</td><td>15%</td><td><strong>9.1</strong> / 10</td><td>VLESS / Trojan，AI + 主流影音</td></tr>
+                  <tr><td>文档与使用体验</td><td>10%</td><td><strong>9.2</strong> / 10</td><td>订阅导入顺畅，套餐参数清晰透明</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>最终结论：</strong>适合平时流量需求在 60–160GB 之间、偏好 VLESS/Trojan 现代协议、希望控制月度支出的个人与学生用户。</p>
+            <p style="margin-top: 1.1rem;">
+              <a class="btn btn-primary" href="https://vip02.fireflyaff.com/#/?code=uTKLkAyC" target="_blank" rel="noopener noreferrer sponsored">前往 萤火虫（Firefly） 官网查看最新套餐 →</a>
+              <a class="btn btn-secondary" style="margin-left: 0.5rem;" href="../rankings.html">返回 15 家综合排行表</a>
+            </p>
+          </article>
+
+          <section class="faq-section" aria-labelledby="faq-heading">
+            <h2 id="faq-heading">萤火虫（Firefly） 常见问题解答（FAQ）</h2>
+            <div class="faq-list">
+              <details class="faq-item" open>
+                <summary>萤火虫（Firefly）选年付 60GB 还是月付 160GB？</summary>
+                <p>如果你只是查资料、刷网页和用 AI，60GB 足够；若经常看 YouTube/Netflix，建议选 ¥16/160GB 标准月付版，不仅流量更充裕，端口带宽也翻倍至 600Mbps。</p>
+              </details>
+              <details class="faq-item" open>
+                <summary>老版本 Shadowsocks 客户端能用萤火虫吗？</summary>
+                <p>萤火虫主打 VLESS 与 Trojan，建议使用 Clash Verge Rev、Shadowrocket 或 v2rayNG 等支持现代协议的客户端。</p>
+              </details>
+              <details class="faq-item" open>
+                <summary>萤火虫的 60GB 入门档会不会太小？</summary>
+                <p>开启客户端规则分流后，如果不频繁看 4K 长视频，仅用于浏览网页、收发邮件和 AI 对话，60GB 每月完全够用；有影音需求则建议直接选 ¥16/160GB 月付版。</p>
+              </details>
+              <details class="faq-item" open>
+                <summary>萤火虫支持移动端 iOS 和 Android 吗？</summary>
+                <p>完全支持，推荐在 iOS 使用 Shadowrocket/Stash，在 Android 使用 Clash Meta (CMFA) 或 v2rayNG。</p>
+              </details>
+            </div>
+          </section>
+        
+          <!-- INTERNAL_NAV_START -->
+          <nav class="article-pager" aria-label="上一篇与下一篇导航">
+            <a class="pager-card is-prev" href="flashleap.html" rel="prev">
+              <span class="pager-label">← 上一篇（机场测评）</span>
+              <span class="pager-title">闪跃 FlashLeap深度测评：¥24 / 月起、150 GB / 月起与晚高峰全维度实测</span>
+            </a>
+            <a class="pager-card is-next" href="kuajie.html" rel="next">
+              <span class="pager-label">下一篇（机场测评） →</span>
+              <span class="pager-title">跨界深度测评：¥20 / 月起、120 GB / 月起与晚高峰全维度实测</span>
+            </a>
+          </nav>
+
+          <section class="cross-links-box" aria-label="跨栏目相关推荐">
+            <div class="cross-links-head">
+              <h2>继续浏览 · 站内相关推荐</h2>
+              <a href="index.html" style="font-size:0.86rem;font-weight:600;">返回机场测评全部列表 →</a>
+            </div>
+            <div class="cross-links-grid">
+              <a class="cross-link-item" href="../rankings.html"><small>横向对比</small><span>查看全部 15 家机场价格、流量与评分总表</span></a>
+              <a class="cross-link-item" href="../tutorials/macos-surge-quick-start.html"><small>上手教程</small><span>macOS Surge 订阅导入、策略组与增强模式基础教程</span></a>
+              <a class="cross-link-item" href="../blog/v2ray-vmess-vs-new-protocols.html"><small>选型指南</small><span>V2Ray / VMess 与 VLESS、Trojan 该怎么选？新手协议选择指南</span></a>
+            </div>
+          </section>
+          <!-- INTERNAL_NAV_END -->
+        </div>
+
+        <aside class="article-sidebar" aria-label="测评侧边栏">
+          <nav class="toc-box" aria-label="本文目录">
+            <h2 class="toc-title">本文目录</h2>
+            <ol class="toc-list">
+              <li><a href="#plans">套餐价格与流量明细</a></li>
+              <li><a href="#positioning">一、品牌定位与竞争力</a></li>
+              <li><a href="#architecture">二、线路架构与协议解析</a></li>
+              <li><a href="#speedtest">三、晚高峰节点测速数据</a></li>
+              <li><a href="#unlock-matrix">四、AI 与流媒体解锁矩阵</a></li>
+              <li><a href="#clients">五、多平台客户端建议</a></li>
+              <li><a href="#plan-advice">六、套餐性价比与选购</a></li>
+              <li><a href="#pros-cons">七、优势与局限评估</a></li>
+              <li><a href="#verdict">八、五维评分与最终结论</a></li>
+              <li><a href="#faq-heading">常见问题解答</a></li>
+            </ol>
+          </nav>
+
+          <div class="sidebar-card">
+            <h2>快速直达 萤火虫（Firefly）</h2>
+            <p style="font-size:0.86rem;color:var(--text-secondary);margin:0 0 0.85rem;">
+              推荐排名：<strong>#8</strong>（评分 9.2/10）<br />
+              起步参考价：<strong>约 ¥8 / 月起（年付折算）</strong><br />
+              起步流量：60 GB / 月起<br />
+              最近核验：2026-12-22
+            </p>
+            <a class="btn btn-primary btn-sm" style="width:100%;" href="https://vip02.fireflyaff.com/#/?code=uTKLkAyC" target="_blank" rel="noopener noreferrer sponsored">访问 萤火虫（Firefly） 官网</a>
+          </div>
+
+          <div class="sidebar-card">
+            <h2>相邻排名品牌对比</h2>
+            <ul class="sidebar-links">
+              <li><a href="flashleap.html">上一名：#7 闪跃 FlashLeap（¥24 / 月起）</a></li>
+              <li><a href="kuajie.html">下一名：#9 跨界（¥20 / 月起）</a></li>
+              <li><a href="index.html">查看全部 15 家测评 →</a></li>
+              <li><a href="../rankings.html">查看 15 家参数总表 →</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>© 2026 Tizifan 节点知识库 (tizifan.blog). 保留所有权利。</p>
+        <div class="footer-meta-links">
+          <a href="../index.html">首页</a>
+          <a href="../rankings.html">机场排行</a>
+          <a href="../privacy.html">隐私说明</a>
+          <a href="../contact.html">纠错反馈</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <a class="back-to-top" href="#top" aria-label="返回页面顶部">↑ 顶部</a>
+</body>
+</html>

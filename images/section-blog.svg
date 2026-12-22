@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="网络优化与节点知识博客专栏配图">
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="48" y="48" width="1104" height="534" rx="24" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="92" y="96" width="126" height="36" rx="18" fill="#ccfbf1"/>
+  <text x="155" y="120" text-anchor="middle" fill="#0f766e" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600">博客专栏</text>
+  <text x="92" y="188" fill="#0f172a" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="42" font-weight="700">网络实践笔记与持续观察</text>
+  <text x="92" y="234" fill="#475569" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22">记录真实使用场景中的网络调优思路、选型复盘与知识库月度更新</text>
+  <g transform="translate(92, 290)" fill="#f1f5f9">
+    <rect width="1016" height="64" rx="12"/>
+    <rect y="84" width="840" height="64" rx="12"/>
+    <rect y="168" width="920" height="64" rx="12"/>
+  </g>
+  <g transform="translate(116, 330)" fill="#334155" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20">
+    <text y="0">• 如何评估一款机场是否值得作为长期主力订阅？</text>
+    <text y="84">• 家庭宽带 DNS 污染排查与分流规则精细化实践</text>
+    <text y="168">• 2026 季度节点复测与套餐变动核验记录</text>
+  </g>
+</svg>

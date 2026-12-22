@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="多平台代理客户端订阅导入与分流设置流程图">
+  <rect width="1200" height="630" fill="#f1f5f9"/>
+  <rect x="48" y="48" width="1104" height="534" rx="24" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="92" y="126" fill="#0f172a" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="40" font-weight="700">使用教程 · 客户端快速上手流程</text>
+  <text x="92" y="168" fill="#475569" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">适用于 Windows、macOS、iOS 与 Android 的标准配置四步法</text>
+  <g transform="translate(92, 240)" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="0" y="0" width="232" height="240" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+    <circle cx="48" cy="52" r="22" fill="#0f4c5c"/>
+    <text x="48" y="59" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="700">1</text>
+    <text x="26" y="112" fill="#0f172a" font-size="22" font-weight="700">安装客户端</text>
+    <text x="26" y="150" fill="#475569" font-size="17">选择官方开源或</text>
+    <text x="26" y="178" fill="#475569" font-size="17">应用商店正版软件</text>
+
+    <rect x="260" y="0" width="232" height="240" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+    <circle cx="308" cy="52" r="22" fill="#0f4c5c"/>
+    <text x="308" y="59" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="700">2</text>
+    <text x="286" y="112" fill="#0f172a" font-size="22" font-weight="700">导入订阅链接</text>
+    <text x="286" y="150" fill="#475569" font-size="17">复制订阅地址并</text>
+    <text x="286" y="178" fill="#475569" font-size="17">开启自动定时更新</text>
+
+    <rect x="520" y="0" width="232" height="240" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+    <circle cx="568" cy="52" r="22" fill="#0f4c5c"/>
+    <text x="568" y="59" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="700">3</text>
+    <text x="546" y="112" fill="#0f172a" font-size="22" font-weight="700">启用规则分流</text>
+    <text x="546" y="150" fill="#475569" font-size="17">国内直连、海外</text>
+    <text x="546" y="178" fill="#475569" font-size="17">代理，节省流量</text>
+
+    <rect x="780" y="0" width="232" height="240" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+    <circle cx="828" cy="52" r="22" fill="#0f4c5c"/>
+    <text x="828" y="59" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="700">4</text>
+    <text x="806" y="112" fill="#0f172a" font-size="22" font-weight="700">测速与排障</text>
+    <text x="806" y="150" fill="#475569" font-size="17">核查系统时间、</text>
+    <text x="806" y="178" fill="#475569" font-size="17">DNS 与备用节点</text>
+  </g>
+</svg>

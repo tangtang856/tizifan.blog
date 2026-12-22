@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="首选机场推荐分场景选型决策示意图">
+  <rect width="1200" height="630" fill="#f1f5f9"/>
+  <rect x="48" y="48" width="1104" height="534" rx="24" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="92" y="92" width="144" height="36" rx="18" fill="#e0f2fe"/>
+  <text x="164" y="116" text-anchor="middle" fill="#0369a1" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600">选型决策框架</text>
+  <text x="92" y="182" fill="#0f172a" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="42" font-weight="700">首选机场推荐 · 按场景匹配方案</text>
+  <text x="92" y="224" fill="#475569" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22">先明确预算、晚高峰稳定性与流量需求，再对照线路与协议能力</text>
+  <g transform="translate(92, 276)">
+    <rect width="316" height="236" rx="16" fill="#f8fafc" stroke="#0f4c5c" stroke-width="2"/>
+    <text x="28" y="48" fill="#0f4c5c" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700">01 主力办公 / AI</text>
+    <text x="28" y="92" fill="#334155" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="19">• 优先 IEPL / IPLC 专线</text>
+    <text x="28" y="130" fill="#334155" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="19">• 关注晚高峰低丢包率</text>
+    <text x="28" y="168" fill="#334155" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="19">• 落地 IP 纯净度稳定</text>
+    <rect x="28" y="192" width="132" height="26" rx="13" fill="#0f4c5c"/>
+    <text x="94" y="210" text-anchor="middle" fill="#ffffff" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="14">稳态优先</text>
+  </g>
+  <g transform="translate(442, 276)">
+    <rect width="316" height="236" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="28" y="48" fill="#0f172a" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700">02 影音 / 高性价比</text>
+    <text x="28" y="92" fill="#334155" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="19">• BGP 中转 + 充足月流量</text>
+    <text x="28" y="130" fill="#334155" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="19">• 核对倍率与设备上限</text>
+    <text x="28" y="168" fill="#334155" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="19">• 常见流媒体地区解锁</text>
+    <rect x="28" y="192" width="132" height="26" rx="13" fill="#e2e8f0"/>
+    <text x="94" y="210" text-anchor="middle" fill="#334155" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="14">均衡实用</text>
+  </g>
+  <g transform="translate(792, 276)">
+    <rect width="316" height="236" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="28" y="48" fill="#0f172a" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700">03 低频 / 备用冗余</text>
+    <text x="28" y="92" fill="#334155" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="19">• 不限时按量流量包</text>
+    <text x="28" y="130" fill="#334155" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="19">• 避免月度清零浪费</text>
+    <text x="28" y="168" fill="#334155" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="19">• 搭配主力防单点波动</text>
+    <rect x="28" y="192" width="132" height="26" rx="13" fill="#e2e8f0"/>
+    <text x="94" y="210" text-anchor="middle" fill="#334155" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="14">灵活应急</text>
+  </g>
+</svg>

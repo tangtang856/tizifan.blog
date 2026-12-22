@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="机场节点综合排行与多维评分对比示意图">
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="48" y="48" width="1104" height="534" rx="24" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="92" y="128" fill="#0f172a" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="40" font-weight="700">机场排行 · 多维度评分模型</text>
+  <text x="92" y="170" fill="#475569" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">综合晚高峰稳定性、测速吞吐、性价比、协议完善度与售后文档五个维度</text>
+  <g transform="translate(92, 224)" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="0" y="34" fill="#0f172a" font-size="20" font-weight="600">晚高峰稳定性 (30%)</text>
+    <rect x="260" y="12" width="680" height="28" rx="14" fill="#e2e8f0"/>
+    <rect x="260" y="12" width="612" height="28" rx="14" fill="#0f4c5c"/>
+    <text x="960" y="34" fill="#0f4c5c" font-size="20" font-weight="700">9.4</text>
+
+    <text x="0" y="102" fill="#0f172a" font-size="20" font-weight="600">单线程与吞吐 (25%)</text>
+    <rect x="260" y="80" width="680" height="28" rx="14" fill="#e2e8f0"/>
+    <rect x="260" y="80" width="585" height="28" rx="14" fill="#0284c7"/>
+    <text x="960" y="102" fill="#0284c7" font-size="20" font-weight="700">9.1</text>
+
+    <text x="0" y="170" fill="#0f172a" font-size="20" font-weight="600">价格与流量比 (20%)</text>
+    <rect x="260" y="148" width="680" height="28" rx="14" fill="#e2e8f0"/>
+    <rect x="260" y="148" width="544" height="28" rx="14" fill="#0d9488"/>
+    <text x="960" y="170" fill="#0d9488" font-size="20" font-weight="700">8.8</text>
+
+    <text x="0" y="238" fill="#0f172a" font-size="20" font-weight="600">协议与解锁兼容 (15%)</text>
+    <rect x="260" y="216" width="680" height="28" rx="14" fill="#e2e8f0"/>
+    <rect x="260" y="216" width="560" height="28" rx="14" fill="#2563eb"/>
+    <text x="960" y="238" fill="#2563eb" font-size="20" font-weight="700">8.9</text>
+
+    <text x="0" y="306" fill="#0f172a" font-size="20" font-weight="600">工单与文档透明 (10%)</text>
+    <rect x="260" y="284" width="680" height="28" rx="14" fill="#e2e8f0"/>
+    <rect x="260" y="284" width="530" height="28" rx="14" fill="#475569"/>
+    <text x="960" y="306" fill="#475569" font-size="20" font-weight="700">8.6</text>
+  </g>
+</svg>

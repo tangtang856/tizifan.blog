@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="机场节点速度与晚高峰延迟实测评估示意图">
+  <rect width="1200" height="630" fill="#f1f5f9"/>
+  <rect x="48" y="48" width="1104" height="534" rx="24" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="92" y="124" fill="#0f172a" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="40" font-weight="700">机场实测 · 延迟与吞吐记录</text>
+  <text x="92" y="166" fill="#475569" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">记录工作日晚高峰 (20:00–23:00) 实际连接表现、丢包情况与服务状态变化</text>
+  <g transform="translate(92, 220)">
+    <rect width="1016" height="300" rx="16" fill="#0f172a"/>
+    <g stroke="#334155" stroke-width="1">
+      <line x1="60" y1="60" x2="960" y2="60"/>
+      <line x1="60" y1="120" x2="960" y2="120"/>
+      <line x1="60" y1="180" x2="960" y2="180"/>
+      <line x1="60" y1="240" x2="960" y2="240"/>
+    </g>
+    <polyline fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" points="70,190 190,175 310,160 430,145 550,152 670,130 790,138 940,126"/>
+    <polyline fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" points="70,220 190,210 310,205 430,195 550,200 670,185 790,190 940,178"/>
+    <text x="70" y="40" fill="#94a3b8" font-family="system-ui, PingFang SC, sans-serif" font-size="16">● IEPL 专线节点稳定性趋势（青色）   ● BGP 中转节点趋势（绿色）</text>
+    <text x="70" y="275" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15">09:00</text>
+    <text x="310" y="275" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15">14:00</text>
+    <text x="550" y="275" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15">20:00 (晚高峰)</text>
+    <text x="860" y="275" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15">23:30</text>
+  </g>
+</svg>
